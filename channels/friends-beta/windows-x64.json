@@ -21,8 +21,11 @@
     },
     "minOSVersion": "Windows 10 Build 19041+ (64-bit)",
     "productName": "Quantum IDE",
-    "buildRevision": 23,
-    "commit": "9df68c0d9a7f50e81a2b2181247d8f5d4280222b",
+    "buildRevision": 24,
+    "commit": "3573f42d0c084968bb1c70274d46612ff619dd1a",
+    "sha256hash": "8f20034f07b3d8b8bd13a42924cc7006625f7d16e3770948380e86082cdd66f6",
+    "size": 183858444,
+    "url": "https://github.com/Quantum-IDE/quantum-ide-distribution/releases/download/v0.1.5-beta.1/Quantum-IDE-0.1.5-beta.1-rev24-win-x64-setup.exe",
     "keyId": "quantum-update-v1-prod",
-    "signature": "r45JVF5E30hpqnYJzHgjN3U9uAdBzvXFGTh1vJYOI0JPMKFpjL+BK5Qq7K0fZzuEg32fpkS7o8a1IiqRqnbOCA=="
+    "signature": "7Wp1jO2vnlcfu3bnJE0IRhuzwrPa755mlHcMlDht719kIhBTzzjPHl8nT5fsWWjJ/WhTx5BpHMTbOnL79vFsDA=="
 }
