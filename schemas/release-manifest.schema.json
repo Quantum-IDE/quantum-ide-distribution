@@ -122,6 +122,27 @@
     "minOSVersion": {
       "type": ["string", "null"],
       "description": "Minimum supported operating system version (e.g., '10.0' for Windows 10)"
+    },
+    "patchType": {
+      "type": "string",
+      "enum": ["zip-patch"],
+      "description": "Lightweight delta patch track type. 'zip-patch' = ZIP archive containing out/ + product.json (~25 MB vs ~183 MB full installer)."
+    },
+    "patchUrl": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://",
+      "description": "Direct HTTPS URL to the ZIP patch asset on GitHub Releases."
+    },
+    "patchSha256": {
+      "type": "string",
+      "pattern": "^[a-fA-F0-9]{64}$",
+      "description": "SHA-256 hex digest of the patch ZIP file (64 chars)."
+    },
+    "patchSizeBytes": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Exact size of the patch ZIP file in bytes."
     }
   },
   "additionalProperties": false,
