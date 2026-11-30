@@ -1,28 +1,13 @@
 {
-    "$schema": "../../schemas/release-manifest.schema.json",
-    "schemaVersion": "2.0.0",
-    "productName": "Quantum IDE",
-    "platform": "windows",
-    "architecture": "x64",
-    "installerType": "inno-user-setup",
     "channel": "friends-beta",
-    "version": "v0.1.5-beta.1",
-    "buildRevision": 18,
-    "commit": "a11b14498711ef4a0b707c5ce95443233a5c3d37",
-    "updateClass": "silent-next-launch",
-    "publishedAt": "2026-11-29T19:23:00.000Z",
-    "available": true,
-    "downloadUrl": "https://github.com/Quantum-IDE/quantum-ide-distribution/releases/download/v0.1.5-beta.1/Quantum-IDE-0.1.5-beta.1-rev18-win-x64-setup.exe",
-    "fileName": "Quantum-IDE-0.1.5-beta.1-rev18-win-x64-setup.exe",
-    "sizeBytes": 183853827,
-    "sha256": "78dd30bb06ed01ce7cd0614420652bf4b750c9a851df99ff56fda0a18136a163",
-    "releaseNotesUrl": "https://github.com/Quantum-IDE/quantum-ide-distribution/releases/tag/v0.1.5-beta.1",
-    "deltaSupport": {
-        "enabled": false,
-        "blockmapUrl": null,
-        "fallbackUrl": null
-    },
-    "minOSVersion": "Windows 10 Build 19041+ (64-bit)",
+    "platform": "windows-x64",
+    "version": "0.1.5-beta.1",
+    "buildRevision": 19,
+    "commit": "1c803c8d563e0029a900cac53bfbab76f408a460",
+    "sizeBytes": 183854848,
+    "sha256": "28c781ef9d7f023020047347f11b0f844a3ec39a076119e66de083209c1aee07",
+    "downloadUrl": "https://github.com/Quantum-IDE/quantum-ide-distribution/releases/download/v0.1.5-beta.1/Quantum-IDE-0.1.5-beta.1-rev19-win-x64-setup.exe",
+    "publishedAt": "2026-11-30T06:54:09Z",
     "keyId": "quantum-update-v1-prod",
-    "signature": "UKj4zyUvV7TTYmG+PgH5TP+0hvm8feKwb8Z2GPstoksBqJmF+wF+MYeLjP+7wqSAkfIrDIi5/RNvc4m88Y9hAA=="
+    "signature": "Iqo08+CfmnYwECIL3ybQZmJ3YxR8rMoXCZQrUpXYQYhHR4BLa7aTqgSVHTpTMwZNF55IuTNx3yo9EcYvgzvSDA=="
 }
