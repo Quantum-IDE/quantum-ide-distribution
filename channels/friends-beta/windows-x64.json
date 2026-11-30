@@ -22,7 +22,7 @@
     "minOSVersion": "Windows 10 Build 19041+ (64-bit)",
     "productName": "Quantum IDE",
     "buildRevision": 20,
-    "commit": "6eb3261522",
+    "commit": "6eb3261522bda0bfac9494b7800c3c34fa3b19b3",
     "keyId": "quantum-update-v1-prod",
-    "signature": "d0x7YE0E1TFEWXia6nhJ4w/4PsKEwZkV39zH20njxAVm8Dj+8dr5GQ85FJNMg5fGBWqXlQOJkNYMvfgXLuulDw=="
+    "signature": "FwcrHIPLqCB8V6QpuCoXJI4rntwJFO06k4vKRwzUUIlxSdkZbUww8Qc2tZ/MinqqnaOHt9jtAIDQoavw8WNRCA=="
 }
