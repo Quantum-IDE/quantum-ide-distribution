@@ -95,6 +95,11 @@
       "pattern": "^[a-fA-F0-9]{64}$",
       "description": "SHA-256 cryptographic digest of the installer file (hex, 64 chars)"
     },
+    "workbenchSha256": {
+      "type": ["string", "null"],
+      "pattern": "^[a-fA-F0-9]{64}$",
+      "description": "SHA-256 cryptographic digest of out/vs/workbench/workbench.desktop.main.js inside the installer payload (hex, 64 chars)"
+    },
     "releaseNotesUrl": {
       "type": ["string", "null"],
       "format": "uri",
