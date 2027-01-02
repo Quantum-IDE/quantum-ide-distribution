@@ -8,6 +8,8 @@
     "updateClass": "manual-consent",
     "installerType": "inno-user-setup",
     "publishedAt": "2027-01-02T08:04:00.000Z",
+    "expiresAt": "2027-07-01T00:00:00.000Z",
+    "sequence": 41,
     "available": true,
     "downloadUrl": "https://github.com/Quantum-IDE/quantum-ide-distribution/releases/download/v0.2.0-beta.1/Quantum-IDE-0.2.0-beta.1-rev41-win-x64-setup.exe",
     "fileName": "Quantum-IDE-0.2.0-beta.1-rev41-win-x64-setup.exe",
@@ -29,5 +31,5 @@
     "buildRevision": 41,
     "commit": "015e188a759aeef7df6035cfb206b3ec0c45be1e",
     "keyId": "quantum-update-v1-prod",
-    "signature": "k1+ACDgDNJ06NvwzaN4NhW+J0JjdAu+EfFtGSCF5P7CIXccoBWc2ktJmJSlo4AfmfWd53BY9O3TNOwpvL5jHDg=="
+    "signature": "FSsL1R28yX8J1+KzloA2M8E50H2IZOcxTCl8XeeTJ2Jj1OZx9bJzhl1uCUg6az07LAI33g9VW+8ZZ/OKVpYqCw=="
 }
