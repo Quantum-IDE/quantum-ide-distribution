@@ -72,6 +72,16 @@
       "format": "date-time",
       "description": "ISO 8601 UTC timestamp of release publication"
     },
+    "expiresAt": {
+      "type": ["string", "null"],
+      "format": "date-time",
+      "description": "ISO 8601 UTC expiry timestamp for anti-freeze protection"
+    },
+    "sequence": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Monotonically increasing manifest sequence number for anti-rollback protection"
+    },
     "available": {
       "type": "boolean",
       "description": "Indicates whether a verified installer asset is actively available for download"
